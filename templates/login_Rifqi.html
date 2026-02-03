@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style_Rifqi.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <title>Database Apotek</title>
+</head>
+<body>
+
+    <center>
+        <h2>Silahkan Login</h2>
+        <div class="container-tabel">
+            <form action="/data" method="post">
+                <label>Username:</label>
+                <input type="text" name="username_rifqi" placeholder="Username" required>
+                <label>Password:</label>
+                <input type="password" name="password_rifqi" placeholder="Password" required>
+            </form>
+            <a href="/dashboard" class="btn-cetak"></i> Login</a>
+        </div>
+    
+    
+</body>
+</html>
